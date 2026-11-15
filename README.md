@@ -7,11 +7,11 @@
 | | | | |
 |---|---|---|---|
 | 🗓️ 注册于 | 2018-02-03 | ⭐ Stars | 30 |
-| 👥 Followers | 56 | 👤 Following | 32 |
+| 👥 Followers | 57 | 👤 Following | 32 |
 | 📦 公开仓库 | 55 | 🔀 Fork | 24 |
-| ✍️ 自有仓库 | 31 | 🔥 累计贡献 | 823 |
+| ✍️ 自有仓库 | 31 | 🔥 累计贡献 | 824 |
 | 🚀 PR 总数 | 217 | ✅ 已合并 | 136 |
-| 📝 近一年提交 | 288 | 🎯 贡献仓库 | 16 |
+| 📝 近一年提交 | 289 | 🎯 贡献仓库 | 16 |
 | 🔥 当前连续 | 0 天 | 🏅 最长连续 | 35 天 |
 | 📝 博客 | [bougiel.github.io](https://bougiel.github.io) | 📫 邮箱 | bougie.liu@qq.com |
 
@@ -21,19 +21,19 @@
 全部 push（UTC+8）：
 
 ```text
-03时  28  ████████████████████████  ← 博客 CI
+03时  21  ████████████████████████  ← 博客 CI
 04时   2  ██  ← 博客 CI
 07时   1  █
-11时  19  ████████████████
+11时  19  ██████████████████████
 12时   2  ██
-13时  10  █████████
-15时   4  ███
+13时  10  ███████████
+15时   4  █████
 16时   1  █
 17时   1  █
-19时  14  ████████████
+19时  12  ██████████████
 20时   2  ██
 21时   2  ██
-22时   2  ██
+22时   1  █
 23时   1  █
 ```
 
@@ -47,10 +47,10 @@
 15时   4  █████
 16时   1  █
 17时   1  █
-19时  14  ██████████████████
+19时  12  ███████████████
 20时   2  ███
 21时   2  ███
-22时   2  ███
+22时   1  █
 23时   1  █
 ```
 
@@ -59,10 +59,10 @@
 ```text
 Monday     3  ██
 Tuesday    4  ███
-Wednesday  3  ██
-Thursday   5  ████
+Wednesday  2  ██
+Thursday   4  ███
 Friday    30  ████████████████████████
-Saturday   7  ██████
+Saturday   6  █████
 Sunday     7  ██████
 ```
 <!--END_SECTION:activity-->
@@ -98,13 +98,13 @@ Batchfile    0.0%  ▏
 | 🗺 | [mymap](https://github.com/bougieL/mymap) | JavaScript | 2 | 2018-05-05 |
 | ⬇️ | [app-downloader](https://github.com/bougieL/app-downloader) | — | 1 | 2026-11-12 |
 | 🎨 | [canvasgallery](https://github.com/bougieL/canvasgallery) | HTML | 1 | 2018-06-25 |
-| 💬 | [chat-agent-releases](https://github.com/bougieL/chat-agent-releases) | — | 1 | 2026-11-09 |
+| 💬 | [chat-agent-releases](https://github.com/bougieL/chat-agent-releases) | — | 1 | 2026-11-14 |
 | 🗜 | [imagemin-sharp](https://github.com/bougieL/imagemin-sharp) | JavaScript | 1 | 2022-04-28 |
 | 🖼 | [puppeteer-prerenderer](https://github.com/bougieL/puppeteer-prerenderer) | TypeScript | 1 | 2022-12-10 |
 | 🧩 | [utools-plugin-sprite](https://github.com/bougieL/utools-plugin-sprite) | JavaScript | 1 | 2019-05-07 |
 | ⚡ | [vuepress-plugin-amp](https://github.com/bougieL/vuepress-plugin-amp) | — | 1 | 2019-12-05 |
 | 🧰 | [bougie-utils](https://github.com/bougieL/bougie-utils) | TypeScript | 0 | 2022-12-11 |
-| 👤 | [bougieL](https://github.com/bougieL/bougieL) | — | 0 | 2026-11-11 |
+| 👤 | [bougieL](https://github.com/bougieL/bougieL) | — | 0 | 2026-11-14 |
 | 📝 | [bougieL.github.io](https://github.com/bougieL/bougieL.github.io) | HTML | 0 | 2026-11-10 |
 | 🖌 | [bvas](https://github.com/bougieL/bvas) | JavaScript | 0 | 2018-07-06 |
 | ☁️ | [cos](https://github.com/bougieL/cos) | TypeScript | 0 | 2022-12-10 |
@@ -128,7 +128,7 @@ Batchfile    0.0%  ▏
 | 仓库 | 版本 | 发布日期 |
 |---|---|---|
 | terminal-manager-releases | [v1.27.2](https://github.com/bougieL/terminal-manager-releases/releases/tag/v1.27.2) | 2026-11-09 |
-| chat-agent-releases | [v1.44.0](https://github.com/bougieL/chat-agent-releases/releases/tag/v1.44.0) | 2026-11-09 |
+| chat-agent-releases | [v1.45.1](https://github.com/bougieL/chat-agent-releases/releases/tag/v1.45.1) | 2026-11-14 |
 
 ### 📈 GitHub Stats
 
