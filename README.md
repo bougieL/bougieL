@@ -7,12 +7,12 @@
 | | | | |
 |---|---|---|---|
 | 🗓️ 注册于 | 2018-02-03 | ⭐ Stars | 30 |
-| 👥 Followers | 57 | 👤 Following | 32 |
-| 📦 公开仓库 | 55 | 🔀 Fork | 24 |
-| ✍️ 自有仓库 | 31 | 🔥 累计贡献 | 824 |
+| 👥 Followers | 58 | 👤 Following | 32 |
+| 📦 公开仓库 | 56 | 🔀 Fork | 24 |
+| ✍️ 自有仓库 | 32 | 🔥 累计贡献 | 837 |
 | 🚀 PR 总数 | 217 | ✅ 已合并 | 136 |
-| 📝 近一年提交 | 289 | 🎯 贡献仓库 | 16 |
-| 🔥 当前连续 | 0 天 | 🏅 最长连续 | 35 天 |
+| 📝 近一年提交 | 301 | 🎯 贡献仓库 | 17 |
+| 🔥 当前连续 | 3 天 | 🏅 最长连续 | 35 天 |
 | 📝 博客 | [bougiel.github.io](https://bougiel.github.io) | 📫 邮箱 | bougie.liu@qq.com |
 
 <!--START_SECTION:activity-->
@@ -24,34 +24,36 @@
 03时  21  ████████████████████████  ← 博客 CI
 04时   2  ██  ← 博客 CI
 07时   1  █
+08时   1  █
 11时  19  ██████████████████████
 12时   2  ██
 13时  10  ███████████
 15时   4  █████
-16时   1  █
+16时   2  ██
 17时   1  █
 19时  12  ██████████████
 20时   2  ██
 21时   2  ██
-22时   1  █
-23时   1  █
+22时   2  ██
+23时   2  ██
 ```
 
 剔除博客 CI 后的真人提交：
 
 ```text
 07时   1  █
+08时   1  █
 11时  19  ████████████████████████
 12时   2  ███
 13时  10  █████████████
 15时   4  █████
-16时   1  █
+16时   2  ███
 17时   1  █
 19时  12  ███████████████
 20时   2  ███
 21时   2  ███
-22时   1  █
-23时   1  █
+22时   2  ███
+23时   2  ███
 ```
 
 真人提交按星期（UTC+8）：
@@ -60,10 +62,10 @@
 Monday     3  ██
 Tuesday    4  ███
 Wednesday  2  ██
-Thursday   4  ███
-Friday    30  ████████████████████████
-Saturday   6  █████
-Sunday     7  ██████
+Thursday   5  ████
+Friday    31  ████████████████████████
+Saturday   7  █████
+Sunday     8  ██████
 ```
 <!--END_SECTION:activity-->
 
@@ -96,16 +98,17 @@ Batchfile    0.0%  ▏
 | 🌈 | [bougie-design](https://github.com/bougieL/bougie-design) | TypeScript | 2 | 2023-01-26 |
 | 🐹 | [golearning](https://github.com/bougieL/golearning) | Go | 2 | 2019-02-25 |
 | 🗺 | [mymap](https://github.com/bougieL/mymap) | JavaScript | 2 | 2018-05-05 |
-| ⬇️ | [app-downloader](https://github.com/bougieL/app-downloader) | — | 1 | 2026-11-12 |
+| ⬇️ | [app-downloader](https://github.com/bougieL/app-downloader) | — | 1 | 2026-11-21 |
 | 🎨 | [canvasgallery](https://github.com/bougieL/canvasgallery) | HTML | 1 | 2018-06-25 |
-| 💬 | [chat-agent-releases](https://github.com/bougieL/chat-agent-releases) | — | 1 | 2026-11-14 |
+| 💬 | [chat-agent-releases](https://github.com/bougieL/chat-agent-releases) | — | 1 | 2026-11-19 |
 | 🗜 | [imagemin-sharp](https://github.com/bougieL/imagemin-sharp) | JavaScript | 1 | 2022-04-28 |
 | 🖼 | [puppeteer-prerenderer](https://github.com/bougieL/puppeteer-prerenderer) | TypeScript | 1 | 2022-12-10 |
 | 🧩 | [utools-plugin-sprite](https://github.com/bougieL/utools-plugin-sprite) | JavaScript | 1 | 2019-05-07 |
 | ⚡ | [vuepress-plugin-amp](https://github.com/bougieL/vuepress-plugin-amp) | — | 1 | 2019-12-05 |
+| 📦 | [agents](https://github.com/bougieL/agents) | Shell | 0 | 2026-11-21 |
 | 🧰 | [bougie-utils](https://github.com/bougieL/bougie-utils) | TypeScript | 0 | 2022-12-11 |
-| 👤 | [bougieL](https://github.com/bougieL/bougieL) | — | 0 | 2026-11-14 |
-| 📝 | [bougieL.github.io](https://github.com/bougieL/bougieL.github.io) | HTML | 0 | 2026-11-10 |
+| 👤 | [bougieL](https://github.com/bougieL/bougieL) | — | 0 | 2026-11-15 |
+| 📝 | [bougieL.github.io](https://github.com/bougieL/bougieL.github.io) | HTML | 0 | 2026-11-15 |
 | 🖌 | [bvas](https://github.com/bougieL/bvas) | JavaScript | 0 | 2018-07-06 |
 | ☁️ | [cos](https://github.com/bougieL/cos) | TypeScript | 0 | 2022-12-10 |
 | 🧊 | [gha-sandbox-2](https://github.com/bougieL/gha-sandbox-2) | — | 0 | 2026-11-06 |
@@ -120,15 +123,15 @@ Batchfile    0.0%  ▏
 | 🧪 | [react-test](https://github.com/bougieL/react-test) | JavaScript | 0 | 2023-01-04 |
 | 🧾 | [react-typescript-start](https://github.com/bougieL/react-typescript-start) | JavaScript | 0 | 2019-05-22 |
 | 🤖 | [skills](https://github.com/bougieL/skills) | — | 0 | 2026-10-11 |
-| 🖥 | [terminal-manager-releases](https://github.com/bougieL/terminal-manager-releases) | — | 0 | 2026-11-09 |
+| 🖥 | [terminal-manager-releases](https://github.com/bougieL/terminal-manager-releases) | — | 0 | 2026-11-21 |
 | 🔁 | [utools-plugin-transfer](https://github.com/bougieL/utools-plugin-transfer) | TypeScript | 0 | 2022-09-23 |
 
 ### 🏷️ Releases
 
 | 仓库 | 版本 | 发布日期 |
 |---|---|---|
-| terminal-manager-releases | [v1.27.2](https://github.com/bougieL/terminal-manager-releases/releases/tag/v1.27.2) | 2026-11-09 |
-| chat-agent-releases | [v1.45.1](https://github.com/bougieL/chat-agent-releases/releases/tag/v1.45.1) | 2026-11-14 |
+| chat-agent-releases | [v1.46.0](https://github.com/bougieL/chat-agent-releases/releases/tag/v1.46.0) | 2026-11-15 |
+| terminal-manager-releases | [v1.29.2](https://github.com/bougieL/terminal-manager-releases/releases/tag/v1.29.2) | 2026-11-21 |
 
 ### 📈 GitHub Stats
 
